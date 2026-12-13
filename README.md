@@ -1,6 +1,8 @@
-# Excel analytics portfolio
+# Excel analytics
 
-Two case studies pairing interactive Excel dashboards with executed Python notebooks. Each project documents the business decision, data validation, KPI definitions, and steps to reproduce the analysis.
+I build Excel dashboards that help teams decide where to investigate and what to prioritize. In my retail case study, I analyzed **541,909 invoice lines** and found that one SKU accounted for **35.2% of recorded cancellation value**. In my NYC taxi case study, I used **9.55 million pickup records** to identify the busiest zones and hours for a fleet coverage pilot.
+
+Each case study includes an interactive Excel workbook and an executed Python notebook that documents how I cleaned the source data, defined the metrics, and reconciled the dashboard totals.
 
 | Project | Business decision | Explore |
 | --- | --- | --- |
