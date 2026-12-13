@@ -1,6 +1,10 @@
 # Excel analytics
 
-I build Excel dashboards that help teams decide where to investigate and what to prioritize. In my retail case study, I analyzed **541,909 invoice lines** and found that one SKU accounted for **35.2% of recorded cancellation value**. In my NYC taxi case study, I used **9.55 million pickup records** to identify the busiest zones and hours for a fleet coverage pilot.
+I build Excel dashboards that help teams decide where to investigate and what to prioritize.
+
+- **Retail:** One SKU accounted for **35.2%** of recorded cancellation value across 541,909 source invoice lines.
+- **NYC taxi:** I analyzed **9.55 million pickups** to identify the busiest zones and hours for a fleet coverage pilot.
+- **CFPB credit cards:** Complaints about purchases shown on statements rose from **13,036 to 18,013** between 2024 and 2025, the largest gain in complaint share at **3.14 percentage points**.
 
 Each case study includes an interactive Excel workbook and an executed Python notebook that documents how I cleaned the source data, defined the metrics, and reconciled the dashboard totals.
 
