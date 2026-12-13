@@ -1,0 +1,10 @@
+# Recreated by the notebook
+**/data/raw/
+**/data/processed/
+*.inspect.ndjson
+
+# Local tooling
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+~$*.xlsx
