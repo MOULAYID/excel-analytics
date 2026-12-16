@@ -1,6 +1,10 @@
 # Excel analytics
 
-I build Excel dashboards that help teams decide where to investigate and what to prioritize.
+Three Excel case studies show how source data becomes a dashboard for a specific business decision. Each project includes a workbook, a preview, and a Python notebook with the preparation and reconciliation steps.
+
+## Explore a case study
+
+Open a dashboard preview from the table, then download the workbook to use its filters in Excel. The accompanying notebook explains upstream cleaning and metric definitions. The findings below apply to each study’s documented source and time period.
 
 - **Retail:** One SKU accounted for **35.2%** of recorded cancellation value across 541,909 source invoice lines.
 - **NYC taxi:** I analyzed **9.55 million pickups** to identify the busiest zones and hours for a fleet coverage pilot.
